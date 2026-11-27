@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://movematessa.co.za/sitemap.xml
+Sitemap: https://nextmovesa.co.za/sitemap.xml
